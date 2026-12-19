@@ -1,0 +1,80 @@
+@charset "UTF-8";
+
+body {
+    background-color: #101828;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #d6c7c7;
+    font-family: Arial, Helvetica, sans-serif;
+
+}
+@media (min-width: 10px) and (max-width: 1000px) {
+    main {
+    width: 75%;
+    margin: auto;
+}
+}
+@media (min-width: 1001px) {
+    main {
+    width: 50%;
+    margin: auto;
+}
+}
+.modulos {
+    border: 2px solid #344054;
+    border-radius: 10px;
+    padding-left: 3px;
+    padding-right: 2px;
+    margin-bottom: 5px;
+    
+}
+
+h1 {
+    background-color: #1D2939;
+
+
+   
+}
+h3 {
+    background-color: #1D2939;
+   
+}
+h4 {
+    text-decoration: underline;
+}
+strong {
+    font-weight: bolder;
+    text-shadow: 1px 1px 1px #5F0027;
+}
+a {
+    color: #5F0027;
+}
+a:visited {
+    color: #7f0e3d;
+}
+a:hover {
+    color: #ac0048;
+}
+.surpresa {
+    display: none;
+}
+#aviso-surpresa:hover + .surpresa {
+    display: block;
+}
+#caixa-exemplo {
+    width: 200px;
+    background-color: white;
+    padding: 10px;
+    border-width: 2px;
+    border-color: #d6c7c7;
+    border-style: solid;
+    outline-width: 20px;
+    outline-color: #7f0e3d;
+    outline-style: solid;
+    margin: auto;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+footer {
+    margin-left: 70em;
+}
+

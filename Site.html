@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="pt_BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aula HTML5</title>
+    <link rel="stylesheet" href=Site.css>
+</head>
+<body>
+    <main>
+    <div class="modulos">
+        <h1>SEJA BEM VINDO AO HTML5</h1>
+        <h2>Modulo 1</h2>
+        <h3>Formatação</h3>
+        <h4>Negrito e Italico</h4>
+            <p>Para <strong>negrito</strong>, se utilia a tag "strong"</p>
+            <p>Para <em>italico</em>, se utiliza a tag "em"</p>
+        <h4>Marca texto</h4>
+            <p>Para <mark>marcar</mark> um texto, utilizamos a tag "mark"</p>
+        <h4>Deletado e inserido</h4>
+            <p>Para <del>riscarmos</del> um texto, utilizamos a tag "del"</p>
+            <p>Para <ins>sublinharmos</ins> um texto utilizamos a tag "ins"</p>
+        <h4>Sobrescrito e Subscrito</h4>
+            <p>Para textos <sup>sobrescritos</sup>, utilizamos a tag "sup"</p>
+            <p>Para textos <sub>subscritos</sub>, utilizamos a tag "sub"</p>
+        <h4>Códigos</h4>
+            <p>Para códigos, utilizamos a tag "pre" e "code", por exemplo:
+        <pre><code>
+        nome = input("Qual é o seu nome?")
+        print(nome"é incrível")
+        </code></pre>
+            </p>
+        <h4>Citações</h4>
+            <p>Para <q>citações simples</q>, utilizamos a tag "q"</p>
+            <p>Para <blockquote>citações em bloco</blockquote>, utilizamos a tag "blockquote"</p>
+        <h4>Abreviações</h4>
+            <p>Para <abbr title="abreviações">abvs</abbr>, utilizamos a tag "abbr"</p>
+        <h3>Listas</h3>
+        <h4>Listas ordenadas</h4>
+        <ol type="1" start="1">
+            <li>type="1"</li>
+            <li>type="A"</li>
+            <li>type="a"</li>
+            <li>type="I"</li>
+            <li>type="i"</li>
+        </ol>
+        <h4>Listas não ordenadas</h4>
+        <ul type="disc">
+            <li>type="disc"</li>
+            <li>type="circle"</li>
+            <li>type="square"</li>
+        </ul>
+        <h4>Listas mistas</h4>
+        <ol>
+            <li>Exemplo 1</li>
+            <ol type="a">
+                <li>Subexemplo a</li>
+                <li>Subexemplo b</li>
+            </ol>
+        </ol>
+        <h4>Listas de definição</h4>
+        <dl>
+            <dt>Termo 1</dt>
+            <dd>Descrição 1</dd>
+            <dt>Termo 2</dt>
+            <dd>Descrição 2</dd>
+        </dl>
+        <h3>Links</h3>
+        <h4>Links externo</h4>
+        <p>Voce pode acessar o github do <a href="https://github.com/gustavoguanabara/html-css/tree/master" target="_blank" rel="external">curso em video</a></p>
+        <h4>Links interno</h4>
+        <p>Acesse o nosso <a href="Gato.html" rel="next" target="_self">gato</a></p>
+        <h4>Link de download</h4>
+        <p>Baixe a aula <a href="Downloads/10 - Ligações em toda parte.pdf" download="10 - Ligações em toda parte.pdf" type="application/pdf">aqui</a></p>
+        <h3>Imagem dinâmica</h3>
+        <picture>
+            <source media="(max-width:750px)" srcset="Imagens/Logo_Cel.jpeg" >
+           <source media="(max-width:1050px)" srcset="Imagens/Logo_Tablet.jpeg" >
+            <img src="Imagens/Logo_PC.jpeg" alt="Imagem flexível">
+        </picture>
+        <h3>Áudio</h3>
+        <p>Para usarmos audios, utilizamos a tag "audio" e "controls"</p>
+        <audio preload="metadata" controls>
+            <source src="Audios/audio1.mp3" type="audio/mpeg">
+        </audio>
+        <h3>Video</h3>
+        <p>Para usarmos um video em hospedagem interna, usamos a tag"video"</p>
+        <video controls width="300px">
+            <source src="Videos/Video1a.mp4" type="video/mp4">
+            <source src="Videos/Video1a.webm" type="video/webm">
+        </video>
+    </div>
+   <div class="modulos">
+    <h2>Modulo 2</h2>
+    <h3>Grouping tags</h3>
+    <p>As grouping tags são: <strong>header(cabeçalho), nav(links), main(principal), section(seções), article(artigo independente), aside(complementar), footer(rodapé)</strong></p>
+   </div>
+   
+    
+    
+    
+    <p><a href="Site2.html">Acesse a pagina de CSS</a></p>
+</main>
+<footer>
+    <p>Eu gosto de laranja</p>
+</footer>
+</body>
+</html>
