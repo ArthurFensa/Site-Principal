@@ -11,7 +11,10 @@ body {
     main {
     width: 75%;
     margin: auto;
+    
 }
+    
+    
 }
 @media (min-width: 1001px) {
     main {
@@ -53,6 +56,12 @@ a:visited {
 }
 a:hover {
     color: #ac0048;
+}
+video {
+    width: 100%;
+}
+audio {
+    width: 75%;
 }
 .surpresa {
     display: none;
