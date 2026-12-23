@@ -139,3 +139,20 @@ left: 50%;
 top: 50%;
 transform: translate(-50%, -50%);
 }
+table {
+    
+    border-collapse: collapse;
+    margin: 0px 0px 5px 5px;
+    position: relative;
+}
+td {
+    border: 1px solid lightblue;
+    width: 100px;
+    background-color: lightslategray;
+    color: black;
+}
+td.out-table {
+    background-color: lightblue;
+    border-color: black;
+}
+
