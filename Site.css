@@ -13,8 +13,6 @@ body {
     margin: auto;
     
 }
-    
-    
 }
 @media (min-width: 1001px) {
     main {
@@ -33,9 +31,6 @@ body {
 
 h1 {
     background-color: #1D2939;
-
-
-   
 }
 h3 {
     background-color: #1D2939;
