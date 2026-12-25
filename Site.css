@@ -161,3 +161,15 @@ td.out-table {
 iframe#gato-iframe {
     width: 100%;
 }
+iframe#pusher {
+    display: block;
+    width: 90%;
+    aspect-ratio: 16/9;
+    margin: auto;
+}
+iframe#maps {
+    display: block;
+    width: "90%";
+    aspect-ratio: 1/1;
+    margin: auto;
+}
