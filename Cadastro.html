@@ -9,9 +9,12 @@
 <body>
     <section>
         <h1>Faça o seu cadastro</h1>
-        <form action="">
-            <p>Nome: <input type="text" name="nome" id="nome"></p>
-            <p>Sobrenome: <input type="text" name="sobrenome"id="sobrenome"></p>
+        <form action="cadastro.php" autocomplete="off" method="post">
+            <p><label for="inome">Nome:</label>
+                <input type="text" name="nome" id="inome" maxlength="20" placeholder="Digite o seu nome" >
+            </p>
+            <p><label for="isobrenome">Sobrenome:</label> 
+                <input type="text" name="sobrenome"id="isobrenome" maxlength="20" placeholder= "Digite o seu sobrenome"></p>
             <p><input type="submit" value="Enviar" id="enviar"></p>
         </form>
     </section>
