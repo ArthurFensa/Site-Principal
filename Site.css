@@ -28,7 +28,11 @@ body {
     margin-bottom: 5px;
     
 }
-
+html, body {
+    overflow-x: hidden;
+    max-width: 100%;
+    margin: 0;
+}
 h1 {
     background-color: #1D2939;
 }
@@ -54,6 +58,10 @@ a:hover {
 }
 video {
     width: 100%;
+} 
+pre , pre code {
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
 }
 audio {
     width: 75%;
@@ -150,4 +158,6 @@ td.out-table {
     background-color: lightblue;
     border-color: black;
 }
-
+iframe#gato-iframe {
+    width: 100%;
+}
