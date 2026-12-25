@@ -1,0 +1,28 @@
+@charset "UTF-8";
+
+html, body {
+    margin: 0;
+    height: 100%;
+}
+body {
+    position: relative;
+    background: #101828 url(Imagens/Coelho-fundo.jpg) no-repeat;
+    background-size: cover;
+}
+section {
+    position: absolute;
+    right: 0%;
+    top: 0%;
+    height: 90vh;
+    aspect-ratio: 10/16;
+    background-color: #101828e4;
+    color: white;
+    padding: 10px;
+}
+h1 {
+    font-variant: small-caps;
+    text-align: center;
+}
+input#enviar {
+    margin-left: 10%;
+}
