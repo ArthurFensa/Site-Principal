@@ -8,6 +8,7 @@ body {
     position: relative;
     background: #101828 url(Imagens/Coelho-fundo.jpg) no-repeat;
     background-size: cover;
+    width: 100vw;
 }
 section {
     position: absolute;
@@ -23,6 +24,11 @@ h1 {
     font-variant: small-caps;
     text-align: center;
 }
-input#enviar {
-    margin-left: 10%;
+
+input#botão {
+    margin-left: 10px;
+    
+}
+@med {
+    
 }
